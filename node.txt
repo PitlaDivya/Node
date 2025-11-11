@@ -1,0 +1,16 @@
+imdb-api@1.0.0 seed
+> node src/seed/seed.js
+
+MongoDB connected
+Ethereal account created. View emails at: https://ethereal.email/messages
+Ethereal credentials for local dev: {
+  user: 'saeblidmmxvavwtz@ethereal.email',
+  pass: '7RUNrqpQNVFFpmhkKS',
+  smtp: { host: 'smtp.ethereal.email', port: 587, secure: false },
+  imap: { host: 'imap.ethereal.email', port: 993, secure: true },
+  pop3: { host: 'pop3.ethereal.email', port: 995, secure: true },
+  web: 'https://ethereal.email',
+  mxEnabled: false
+}
+Admin created: admin@example.com password: admin123
+Inserted sample movies
